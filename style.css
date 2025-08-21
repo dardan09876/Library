@@ -1,0 +1,10 @@
+.book-card {
+  border: 1px solid #ddd;
+  padding: 1rem;
+  margin: 0.5rem;
+  border-radius: 8px;
+  background: #f9f9f9;
+}
+.book-card button {
+  margin: 0.25rem;
+}
